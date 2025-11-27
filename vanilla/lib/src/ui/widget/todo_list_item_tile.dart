@@ -21,8 +21,8 @@ class TodoListItemTile extends StatelessWidget {
       key: Key('todo-list-item-${todo.id}'),
       onDismissed: (_) => removeTodo(todo),
       child: ListTile(
-        onTap: () => context.goNamed(TodoViewScreen.routeName,
-            pathParameters: {'todoId': todo.id}),
+        onTap: () => throw 'Controlled failure',
+        // onTap: () => context.goNamed(TodoViewScreen.routeName, pathParameters: {'todoId': todo.id}),
         leading: Checkbox(
           value: todo.complete,
           onChanged: (complete) => updateTodo(
